@@ -7,7 +7,7 @@ countries_dict = {
   'DO': ['Dominican Republic', 11, 16],
   'ZA': ['South Africa', 61, 152],
   'ES': ['Spain', 41, 101],
-  'JP': ['Japan', 45, 109],
+  'JP': ['Japan', 46, 110],
   'KR': ['South Korea', 58, 96],
-  'GR': ['Greece', 71, 121]
+  'GR': ['Greece', 71, 122]
 }
