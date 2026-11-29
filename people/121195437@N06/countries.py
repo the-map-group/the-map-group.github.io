@@ -1,7 +1,7 @@
 countries_dict = {
   'CA': ['Canada', 19, 42],
   'US': ['United States', 124, 591],
-  'FR': ['France', 703, 884],
+  'FR': ['France', 704, 885],
   'CH': ['Switzerland', 450, 592],
   'LV': ['Latvia', 2, 2],
   'EE': ['Estonia', 1, 1],
@@ -26,5 +26,5 @@ countries_dict = {
   'DK': ['Denmark', 67, 70],
   'GB': ['United Kingdom', 135, 170],
   'FI': ['Finland', 249, 313],
-  'BE': ['Belgium', 61, 81]
+  'BE': ['Belgium', 63, 83]
 }
