@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/shabbagaz/',
   'location': 'Preston, England',
   'countries': 4,
-  'markers': 13058,
-  'photos': 21386
+  'markers': 13066,
+  'photos': 21424
 }
