@@ -59,5 +59,6 @@ countries_dict = {
   'MY': ['Malaysia', 55, 101],
   'AD': ['Andorra', 6, 11],
   'NZ': ['New Zealand', 95, 134],
-  'IN': ['India', 68, 212]
+  'IN': ['India', 68, 212],
+  'GR': ['Greece', 112, 217]
 }

@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm8.staticflickr.com/7412/buddyicons/8574514@N02_r.jpg',
   'url': 'https://www.flickr.com/photos/kpmst7/',
   'location': '',
-  'countries': 61,
-  'markers': 3898,
-  'photos': 6604
+  'countries': 62,
+  'markers': 4010,
+  'photos': 6821
 }
