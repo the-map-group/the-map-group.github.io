@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/fvega/',
   'location': 'Sa Rapita, Spain',
   'countries': 13,
-  'markers': 3900,
-  'photos': 6216
+  'markers': 3902,
+  'photos': 6219
 }
