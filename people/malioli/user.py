@@ -7,5 +7,5 @@ user_info = {
   'location': 'Karlovac, Hrvatska',
   'countries': 5,
   'markers': 2737,
-  'photos': 5707
+  'photos': 5708
 }
