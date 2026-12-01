@@ -18,7 +18,7 @@ countries_dict = {
   'SG': ['Singapore', 86, 107],
   'RU': ['Russia', 123, 204],
   'TH': ['Thailand', 78, 88],
-  'FR': ['France', 250, 325],
+  'FR': ['France', 254, 332],
   'MX': ['Mexico', 61, 70],
   'CN': ['China', 285, 456],
   'BS': ['Bahamas', 34, 44],
