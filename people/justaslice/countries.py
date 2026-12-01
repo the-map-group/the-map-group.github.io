@@ -3,7 +3,7 @@ countries_dict = {
   'TH': ['Thailand', 6, 9],
   'NL': ['Netherlands', 14, 18],
   'US': ['United States', 874, 1282],
-  'CN': ['China', 376, 504],
+  'CN': ['China', 377, 505],
   'MY': ['Malaysia', 418, 558],
   'JP': ['Japan', 47, 61],
   'VA': ['Vatican City', 141, 454],
