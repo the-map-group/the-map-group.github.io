@@ -7,5 +7,5 @@ user_info = {
   'location': 'Penticton, British Columbia, Canada',
   'countries': 7,
   'markers': 894,
-  'photos': 905
+  'photos': 906
 }
