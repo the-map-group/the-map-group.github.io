@@ -1,3 +1,3 @@
 countries_dict = {
-  'RU': ['Russia', 49, 227]
+  'RU': ['Russia', 53, 246]
 }
