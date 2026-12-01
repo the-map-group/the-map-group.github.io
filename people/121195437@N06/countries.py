@@ -2,12 +2,12 @@ countries_dict = {
   'CA': ['Canada', 19, 42],
   'US': ['United States', 124, 591],
   'FR': ['France', 705, 886],
-  'CH': ['Switzerland', 450, 592],
+  'CH': ['Switzerland', 451, 593],
   'LV': ['Latvia', 2, 2],
   'EE': ['Estonia', 1, 1],
   'LT': ['Lithuania', 3, 4],
   'DE': ['Germany', 1886, 2908],
-  'IT': ['Italy', 111, 136],
+  'IT': ['Italy', 112, 137],
   'SM': ['San Marino', 1, 2],
   'MC': ['Monaco', 1, 1],
   'AT': ['Austria', 4, 4],
@@ -26,5 +26,5 @@ countries_dict = {
   'DK': ['Denmark', 67, 70],
   'GB': ['United Kingdom', 135, 170],
   'FI': ['Finland', 249, 313],
-  'BE': ['Belgium', 63, 83]
+  'BE': ['Belgium', 64, 84]
 }
