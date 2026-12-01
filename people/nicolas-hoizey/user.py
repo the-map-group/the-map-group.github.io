@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm66.staticflickr.com/65535/buddyicons/38608514@N00_r.jpg',
   'url': 'https://www.flickr.com/photos/nicolas-hoizey/',
   'location': 'Paris, France',
-  'countries': 19,
-  'markers': 449,
-  'photos': 501
+  'countries': 20,
+  'markers': 450,
+  'photos': 502
 }
