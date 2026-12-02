@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/111314495@N05/',
   'location': 'Beachwood, US',
   'countries': 62,
-  'markers': 6096,
-  'photos': 10870
+  'markers': 6099,
+  'photos': 10877
 }
