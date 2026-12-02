@@ -1,5 +1,5 @@
 countries_dict = {
-  'US': ['United States', 938, 3244],
+  'US': ['United States', 939, 3245],
   'LC': ['St Lucia', 2, 2],
   'SX': ['Sint Maarten', 1, 1],
   'BB': ['Barbados', 1, 1],
