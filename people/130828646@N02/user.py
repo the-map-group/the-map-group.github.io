@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm9.staticflickr.com/8684/buddyicons/130828646@N02_r.jpg',
   'url': 'https://www.flickr.com/photos/130828646@N02/',
   'location': 'Entre-Deux, France (Réunion)',
-  'countries': 39,
-  'markers': 19172,
-  'photos': 48554
+  'countries': 0,
+  'markers': 0,
+  'photos': 0
 }
