@@ -35,7 +35,7 @@ countries_dict = {
   'SJ': ['Svalbard and Jan Mayen', 8, 8],
   'PT': ['Portugal', 116, 126],
   'EE': ['Estonia', 36, 36],
-  'LV': ['Latvia', 34, 38],
+  'LV': ['Latvia', 37, 41],
   'GR': ['Greece', 1, 1],
   'LT': ['Lithuania', 1, 1]
 }
