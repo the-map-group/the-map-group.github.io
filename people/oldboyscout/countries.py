@@ -2,7 +2,7 @@ countries_dict = {
   'US': ['United States', 1322, 1519],
   'CA': ['Canada', 7, 8],
   'JO': ['Jordan', 1, 1],
-  'DE': ['Germany', 48, 81],
+  'DE': ['Germany', 50, 93],
   'AT': ['Austria', 13, 15],
   'CZ': ['Czech Republic', 1, 1],
   'HU': ['Hungary', 5, 7],

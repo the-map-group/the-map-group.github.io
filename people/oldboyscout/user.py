@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/oldboyscout/',
   'location': '',
   'countries': 31,
-  'markers': 3115,
-  'photos': 3513
+  'markers': 3117,
+  'photos': 3525
 }
