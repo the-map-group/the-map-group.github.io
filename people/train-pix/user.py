@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/train-pix/',
   'location': 'Farnborough, England',
   'countries': 18,
-  'markers': 11871,
-  'photos': 25404
+  'markers': 11872,
+  'photos': 25407
 }
