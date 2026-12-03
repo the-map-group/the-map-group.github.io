@@ -7343,5 +7343,6 @@ coords_dict = {
   '26.658488,-81.884078': ['US', 'United States'],
   '26.10475,-81.773545': ['US', 'United States'],
   '26.643952,-81.870545': ['US', 'United States'],
-  '26.644408,-81.869637': ['US', 'United States']
+  '26.644408,-81.869637': ['US', 'United States'],
+  '26.641225,-81.873071': ['US', 'United States']
 }
