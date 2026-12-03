@@ -6,7 +6,7 @@ countries_dict = {
   'ES': ['Spain', 1, 1],
   'IT': ['Italy', 3, 3],
   'VN': ['Vietnam', 1, 1],
-  'NL': ['Netherlands', 52, 82],
+  'NL': ['Netherlands', 53, 83],
   'ID': ['Indonesia', 6, 12],
   'FR': ['France', 2, 3],
   'DE': ['Germany', 3, 5],
