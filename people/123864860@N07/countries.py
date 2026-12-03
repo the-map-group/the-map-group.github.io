@@ -38,7 +38,7 @@ countries_dict = {
   'TR': ['Turkey', 29, 50],
   'RU': ['Russia', 31, 43],
   'FJ': ['Fiji', 68, 93],
-  'IE': ['Ireland', 199, 298],
+  'IE': ['Ireland', 205, 307],
   'NO': ['Norway', 478, 626],
   'UZ': ['Uzbekistan', 99, 257],
   'KZ': ['Kazakhstan', 135, 351],

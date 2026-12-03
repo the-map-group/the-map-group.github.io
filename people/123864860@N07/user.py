@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/123864860@N07/',
   'location': 'BRIVIO, Italia',
   'countries': 58,
-  'markers': 7405,
-  'photos': 12335
+  'markers': 7411,
+  'photos': 12344
 }
