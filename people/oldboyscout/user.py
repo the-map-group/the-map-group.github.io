@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm66.staticflickr.com/65535/buddyicons/100209004@N04_r.jpg',
   'url': 'https://www.flickr.com/photos/oldboyscout/',
   'location': '',
-  'countries': 31,
-  'markers': 3117,
-  'photos': 3525
+  'countries': 32,
+  'markers': 3119,
+  'photos': 3536
 }
