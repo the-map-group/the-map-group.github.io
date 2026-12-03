@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm8.staticflickr.com/7442/buddyicons/81504125@N00_r.jpg',
   'url': 'https://www.flickr.com/photos/diwan/',
   'location': 'Magdeburg, Germany',
-  'countries': 26,
-  'markers': 9011,
-  'photos': 9586
+  'countries': 27,
+  'markers': 9013,
+  'photos': 9588
 }
