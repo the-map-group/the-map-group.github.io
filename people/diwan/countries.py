@@ -25,5 +25,5 @@ countries_dict = {
   'SE': ['Sweden', 8, 8],
   'CH': ['Switzerland', 5, 5],
   'KE': ['Kenya', 1, 1],
-  'CY': ['Cyprus', 2, 2]
+  'CY': ['Cyprus', 3, 3]
 }
