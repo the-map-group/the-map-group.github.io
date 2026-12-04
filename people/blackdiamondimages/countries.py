@@ -1,5 +1,5 @@
 countries_dict = {
-  'AU': ['Australia', 13694, 16920],
+  'AU': ['Australia', 13698, 16924],
   'NZ': ['New Zealand', 716, 892],
   'IT': ['Italy', 92, 103],
   'AL': ['Albania', 2, 2],
