@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/veitirtenkauf/',
   'location': '',
   'countries': 2,
-  'markers': 66,
-  'photos': 970
+  'markers': 67,
+  'photos': 971
 }
