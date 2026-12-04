@@ -9,7 +9,7 @@ countries_dict = {
   'IE': ['Ireland', 209, 256],
   'NO': ['Norway', 193, 246],
   'SE': ['Sweden', 136, 172],
-  'LV': ['Latvia', 41, 55],
+  'LV': ['Latvia', 41, 56],
   'EE': ['Estonia', 43, 52],
   'LT': ['Lithuania', 2, 2]
 }
