@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/142678369@N04/',
   'location': 'Torino, Italia',
   'countries': 3,
-  'markers': 7734,
-  'photos': 14567
+  'markers': 7735,
+  'photos': 14577
 }
