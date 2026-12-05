@@ -17,11 +17,11 @@ countries_dict = {
   'KE': ['Kenya', 5, 5],
   'UG': ['Uganda', 284, 1868],
   'BE': ['Belgium', 1, 158],
-  'AR': ['Argentina', 685, 1349],
+  'AR': ['Argentina', 685, 1351],
   'CL': ['Chile', 5, 55],
   'UY': ['Uruguay', 173, 224],
   'DK': ['Denmark', 9, 12],
   'NO': ['Norway', 345, 489],
   'BR': ['Brazil', 35, 40],
-  'PE': ['Peru', 702, 2196]
+  'PE': ['Peru', 704, 2199]
 }
