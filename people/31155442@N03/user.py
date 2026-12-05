@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/31155442@N03/',
   'location': 'Hamilton, Canada',
   'countries': 61,
-  'markers': 15228,
-  'photos': 23514
+  'markers': 15235,
+  'photos': 23522
 }

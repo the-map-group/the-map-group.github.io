@@ -1,5 +1,5 @@
 countries_dict = {
-  'US': ['United States', 7265, 11966],
+  'US': ['United States', 7266, 11967],
   'AR': ['Argentina', 279, 474],
   'AQ': ['Antarctica', 67, 94],
   'CA': ['Canada', 1970, 3010],
@@ -18,7 +18,7 @@ countries_dict = {
   'SG': ['Singapore', 86, 107],
   'RU': ['Russia', 123, 204],
   'TH': ['Thailand', 78, 88],
-  'FR': ['France', 259, 347],
+  'FR': ['France', 265, 354],
   'MX': ['Mexico', 61, 70],
   'CN': ['China', 285, 456],
   'BS': ['Bahamas', 34, 44],
