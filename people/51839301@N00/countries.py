@@ -3,7 +3,7 @@ countries_dict = {
   'TN': ['Tunisia', 232, 431],
   'PT': ['Portugal', 2808, 4298],
   'IT': ['Italy', 13, 16],
-  'FR': ['France', 176, 362],
+  'FR': ['France', 176, 363],
   'ES': ['Spain', 656, 958],
   'MT': ['Malta', 88, 109],
   'CA': ['Canada', 2, 3],
