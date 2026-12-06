@@ -7,5 +7,5 @@ user_info = {
   'location': 'Orono, Maine, USA',
   'countries': 10,
   'markers': 1287,
-  'photos': 1902
+  'photos': 1903
 }
