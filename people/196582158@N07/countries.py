@@ -1,5 +1,5 @@
 countries_dict = {
-  'DE': ['Germany', 31, 31],
+  'DE': ['Germany', 34, 34],
   'CH': ['Switzerland', 667, 837],
   'FR': ['France', 20, 21],
   'NL': ['Netherlands', 7, 8],
