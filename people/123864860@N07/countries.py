@@ -1,5 +1,5 @@
 countries_dict = {
-  'IT': ['Italy', 502, 943],
+  'IT': ['Italy', 503, 952],
   'US': ['United States', 659, 1166],
   'DO': ['Dominican Republic', 80, 152],
   'DJ': ['Djibouti', 42, 69],
