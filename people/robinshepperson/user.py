@@ -7,5 +7,5 @@ user_info = {
   'location': 'Storkow, Germany',
   'countries': 1,
   'markers': 111,
-  'photos': 197
+  'photos': 198
 }
