@@ -37,5 +37,5 @@ countries_dict = {
   'EE': ['Estonia', 36, 36],
   'LV': ['Latvia', 37, 41],
   'GR': ['Greece', 1, 1],
-  'LT': ['Lithuania', 2, 2]
+  'LT': ['Lithuania', 3, 3]
 }
