@@ -7,5 +7,5 @@ user_info = {
   'location': 'Nogent sur Marne, FRANCE',
   'countries': 53,
   'markers': 8754,
-  'photos': 39676
+  'photos': 39678
 }
