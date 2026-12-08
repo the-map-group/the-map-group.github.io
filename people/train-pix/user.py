@@ -7,5 +7,5 @@ user_info = {
   'location': 'Farnborough, England',
   'countries': 18,
   'markers': 11872,
-  'photos': 25411
+  'photos': 25412
 }
