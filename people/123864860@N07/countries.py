@@ -1,6 +1,6 @@
 countries_dict = {
   'IT': ['Italy', 503, 952],
-  'US': ['United States', 659, 1166],
+  'US': ['United States', 662, 1176],
   'DO': ['Dominican Republic', 80, 152],
   'DJ': ['Djibouti', 42, 69],
   'MM': ['Myanmar', 468, 568],
@@ -28,7 +28,7 @@ countries_dict = {
   'CU': ['Cuba', 17, 25],
   'IS': ['Iceland', 321, 545],
   'SJ': ['Svalbard and Jan Mayen', 194, 289],
-  'NZ': ['New Zealand', 265, 413],
+  'NZ': ['New Zealand', 265, 421],
   'LS': ['Lesotho', 15, 19],
   'PY': ['Paraguay', 3, 9],
   'CH': ['Switzerland', 4, 4],
