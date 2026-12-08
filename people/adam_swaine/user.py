@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/adam_swaine/',
   'location': 'london, england',
   'countries': 5,
-  'markers': 19150,
-  'photos': 28114
+  'markers': 19155,
+  'photos': 28122
 }
