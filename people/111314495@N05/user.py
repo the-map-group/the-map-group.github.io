@@ -7,5 +7,5 @@ user_info = {
   'location': 'Beachwood, US',
   'countries': 62,
   'markers': 6100,
-  'photos': 10879
+  'photos': 10884
 }
