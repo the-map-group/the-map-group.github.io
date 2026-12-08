@@ -1,5 +1,5 @@
 countries_dict = {
-  'DK': ['Denmark', 7219, 10990],
+  'DK': ['Denmark', 7220, 10991],
   'CY': ['Cyprus', 411, 481],
   'NL': ['Netherlands', 6, 6],
   'TY': ['Northern Cyprus', 10, 10],
