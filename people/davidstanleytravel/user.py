@@ -7,5 +7,5 @@ user_info = {
   'location': 'Nanaimo, Canada',
   'countries': 129,
   'markers': 9266,
-  'photos': 10969
+  'photos': 10973
 }
