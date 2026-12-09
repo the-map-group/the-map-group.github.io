@@ -6,7 +6,7 @@ countries_dict = {
   'CN': ['China', 15, 18],
   'MY': ['Malaysia', 5, 5],
   'ID': ['Indonesia', 9, 10],
-  'US': ['United States', 282, 407],
+  'US': ['United States', 283, 408],
   'CA': ['Canada', 112, 130],
   'SG': ['Singapore', 5, 6],
   'IM': ['Isle of Man', 1, 2],
