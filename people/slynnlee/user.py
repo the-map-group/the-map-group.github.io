@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/slynnlee/',
   'location': '',
   'countries': 14,
-  'markers': 1281,
-  'photos': 5621
+  'markers': 1308,
+  'photos': 5711
 }
