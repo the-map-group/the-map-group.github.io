@@ -30,5 +30,5 @@ countries_dict = {
   'KR': ['South Korea', 3, 3],
   'BZ': ['Belize', 45, 45],
   'GT': ['Guatemala', 219, 226],
-  'FR': ['France', 3, 19]
+  'FR': ['France', 4, 20]
 }
