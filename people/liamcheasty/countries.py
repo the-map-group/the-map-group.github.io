@@ -26,6 +26,6 @@ countries_dict = {
   'LV': ['Latvia', 1, 22],
   'BE': ['Belgium', 13, 21],
   'MA': ['Morocco', 107, 299],
-  'PT': ['Portugal', 34, 160],
+  'PT': ['Portugal', 35, 161],
   'NO': ['Norway', 183, 605]
 }
