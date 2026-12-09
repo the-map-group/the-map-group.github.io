@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm66.staticflickr.com/65535/buddyicons/69623157@N05_r.jpg',
   'url': 'https://www.flickr.com/photos/fotosavulso/',
   'location': '',
-  'countries': 11,
-  'markers': 588,
-  'photos': 636
+  'countries': 12,
+  'markers': 589,
+  'photos': 637
 }
