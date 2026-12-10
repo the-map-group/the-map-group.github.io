@@ -56,5 +56,5 @@ countries_dict = {
   'GI': ['Gibraltar', 7, 10],
   'GB': ['United Kingdom', 36, 89],
   'PL': ['Poland', 4, 20],
-  'MG': ['Madagascar', 25, 52]
+  'MG': ['Madagascar', 37, 66]
 }
