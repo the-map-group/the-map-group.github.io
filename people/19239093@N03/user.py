@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/19239093@N03/',
   'location': 'Strasbourg, France',
   'countries': 3,
-  'markers': 9730,
-  'photos': 13105
+  'markers': 9735,
+  'photos': 13112
 }
