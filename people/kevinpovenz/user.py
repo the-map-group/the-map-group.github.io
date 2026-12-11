@@ -7,5 +7,5 @@ user_info = {
   'location': 'Jenison Michigan, United States',
   'countries': 11,
   'markers': 963,
-  'photos': 3278
+  'photos': 3279
 }
