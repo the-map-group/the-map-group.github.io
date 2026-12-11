@@ -7,5 +7,5 @@ user_info = {
   'location': 'Mümliswil, Schweiz/Switzerland',
   'countries': 9,
   'markers': 824,
-  'photos': 1011
+  'photos': 1012
 }
