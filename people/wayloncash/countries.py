@@ -1,9 +1,9 @@
 countries_dict = {
-  'ES': ['Spain', 20946, 33664],
+  'ES': ['Spain', 20948, 33666],
   'DE': ['Germany', 1689, 8820],
   'FR': ['France', 223, 1122],
   'CH': ['Switzerland', 203, 249],
-  'US': ['United States', 425, 1209],
+  'US': ['United States', 426, 1210],
   'MX': ['Mexico', 2, 31],
   'AT': ['Austria', 265, 1210],
   'IT': ['Italy', 692, 2377],
