@@ -4,7 +4,7 @@ countries_dict = {
   'IT': ['Italy', 1, 1],
   'DK': ['Denmark', 41, 55],
   'FR': ['France', 22, 31],
-  'NL': ['Netherlands', 47, 66],
+  'NL': ['Netherlands', 47, 67],
   'GB': ['United Kingdom', 1, 2],
   'SE': ['Sweden', 2, 3]
 }
