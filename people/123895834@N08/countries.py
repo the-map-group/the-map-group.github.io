@@ -9,6 +9,6 @@ countries_dict = {
   'BZ': ['Belize', 6, 6],
   'MX': ['Mexico', 12, 13],
   'KY': ['Cayman Islands', 5, 5],
-  'IT': ['Italy', 176, 189],
+  'IT': ['Italy', 177, 190],
   'DE': ['Germany', 13, 14]
 }
