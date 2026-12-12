@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/montenegrina/',
   'location': 'Podgorica, Montenegro',
   'countries': 13,
-  'markers': 1444,
-  'photos': 1632
+  'markers': 1445,
+  'photos': 1633
 }
