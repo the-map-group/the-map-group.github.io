@@ -7,5 +7,5 @@ user_info = {
   'location': 'BRIVIO, Italia',
   'countries': 58,
   'markers': 7436,
-  'photos': 12414
+  'photos': 12424
 }
