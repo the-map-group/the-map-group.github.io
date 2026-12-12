@@ -41,7 +41,7 @@ countries_dict = {
   'BQ': ['Bonaire', 89, 148],
   'CW': ['Curaçao', 60, 88],
   'AW': ['Aruba', 85, 129],
-  'IE': ['Ireland', 53, 69],
+  'IE': ['Ireland', 57, 73],
   'VA': ['Vatican City', 25, 31],
   'BE': ['Belgium', 60, 66],
   'VI': ['U.S. Virgin Islands', 9, 29],
