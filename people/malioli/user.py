@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/malioli/',
   'location': 'Karlovac, Hrvatska',
   'countries': 5,
-  'markers': 2743,
-  'photos': 5716
+  'markers': 2744,
+  'photos': 5717
 }
