@@ -1,5 +1,5 @@
 countries_dict = {
-  'US': ['United States', 777, 1123],
+  'US': ['United States', 778, 1124],
   'BM': ['Bermuda', 13, 13],
   'VN': ['Vietnam', 2, 2],
   'GL': ['Greenland', 1, 1],
