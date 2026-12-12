@@ -7,5 +7,5 @@ user_info = {
   'location': 'Mid North Coast, NSW, Australia',
   'countries': 40,
   'markers': 18353,
-  'photos': 23561
+  'photos': 23563
 }
