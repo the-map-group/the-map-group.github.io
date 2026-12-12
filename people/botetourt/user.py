@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm66.staticflickr.com/65535/buddyicons/82487858@N00_r.jpg',
   'url': 'https://www.flickr.com/photos/botetourt/',
   'location': 'Near Fincastle, Botetourt County, Va., USA',
-  'countries': 12,
-  'markers': 4989,
-  'photos': 9224
+  'countries': 13,
+  'markers': 4992,
+  'photos': 9227
 }
