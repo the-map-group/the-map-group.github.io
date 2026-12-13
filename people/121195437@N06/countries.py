@@ -7,7 +7,7 @@ countries_dict = {
   'EE': ['Estonia', 1, 1],
   'LT': ['Lithuania', 3, 4],
   'DE': ['Germany', 1886, 2908],
-  'IT': ['Italy', 115, 141],
+  'IT': ['Italy', 115, 143],
   'SM': ['San Marino', 1, 2],
   'MC': ['Monaco', 1, 1],
   'AT': ['Austria', 4, 4],
@@ -26,5 +26,5 @@ countries_dict = {
   'DK': ['Denmark', 67, 70],
   'GB': ['United Kingdom', 135, 170],
   'FI': ['Finland', 249, 313],
-  'BE': ['Belgium', 71, 91]
+  'BE': ['Belgium', 72, 92]
 }
