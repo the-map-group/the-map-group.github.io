@@ -1,11 +1,11 @@
 user_info = {
   'id': '161392673@N02',
   'alias': 'charlesinshanghai',
-  'name': 'Charles in Shanghai',
+  'name': 'Pieter Lommerse',
   'avatar': 'https://farm8.staticflickr.com/7908/buddyicons/161392673@N02_r.jpg',
   'url': 'https://www.flickr.com/photos/charlesinshanghai/',
   'location': 'The Netherlands',
   'countries': 17,
-  'markers': 264,
-  'photos': 394
+  'markers': 265,
+  'photos': 395
 }
