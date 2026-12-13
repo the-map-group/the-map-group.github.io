@@ -8,7 +8,7 @@ countries_dict = {
   'FI': ['Finland', 43, 65],
   'FR': ['France', 2, 257],
   'MA': ['Morocco', 57, 463],
-  'CZ': ['Czech Republic', 234, 684],
+  'CZ': ['Czech Republic', 235, 687],
   'OM': ['Oman', 2, 2],
   'GB': ['United Kingdom', 17, 24],
   'IN': ['India', 1006, 3617],
@@ -21,7 +21,7 @@ countries_dict = {
   'CL': ['Chile', 5, 55],
   'UY': ['Uruguay', 173, 224],
   'DK': ['Denmark', 9, 12],
-  'NO': ['Norway', 349, 494],
+  'NO': ['Norway', 351, 496],
   'BR': ['Brazil', 35, 40],
   'PE': ['Peru', 708, 2204]
 }
