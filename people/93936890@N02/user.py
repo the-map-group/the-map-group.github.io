@@ -7,5 +7,5 @@ user_info = {
   'location': 'Victoria, B.C., Canada',
   'countries': 45,
   'markers': 926,
-  'photos': 1352
+  'photos': 1353
 }
