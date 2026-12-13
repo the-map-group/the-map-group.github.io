@@ -3,7 +3,7 @@ countries_dict = {
   'AD': ['Andorra', 623, 632],
   'NZ': ['New Zealand', 322, 337],
   'FR': ['France', 202, 203],
-  'NO': ['Norway', 1004, 1050],
+  'NO': ['Norway', 1005, 1051],
   'AR': ['Argentina', 276, 280],
   'CL': ['Chile', 107, 121],
   'CH': ['Switzerland', 6, 6],
