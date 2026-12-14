@@ -7,5 +7,5 @@ user_info = {
   'location': 'Entre-Deux, France (Réunion)',
   'countries': 39,
   'markers': 19164,
-  'photos': 48696
+  'photos': 48727
 }
