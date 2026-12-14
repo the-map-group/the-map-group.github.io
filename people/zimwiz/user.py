@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/zimwiz/',
   'location': '',
   'countries': 7,
-  'markers': 797,
-  'photos': 1144
+  'markers': 798,
+  'photos': 1145
 }
