@@ -7,5 +7,5 @@ user_info = {
   'location': 'Torino, Italia',
   'countries': 3,
   'markers': 7741,
-  'photos': 14599
+  'photos': 14601
 }
