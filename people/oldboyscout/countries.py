@@ -8,7 +8,7 @@ countries_dict = {
   'HU': ['Hungary', 5, 7],
   'BE': ['Belgium', 5, 6],
   'IT': ['Italy', 2, 2],
-  'CH': ['Switzerland', 8, 8],
+  'CH': ['Switzerland', 9, 9],
   'CN': ['China', 98, 108],
   'NZ': ['New Zealand', 106, 114],
   'IS': ['Iceland', 52, 57],
