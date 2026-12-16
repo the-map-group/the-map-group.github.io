@@ -7,5 +7,5 @@ user_info = {
   'location': 'Úbeda, España',
   'countries': 6,
   'markers': 1182,
-  'photos': 1553
+  'photos': 1554
 }
