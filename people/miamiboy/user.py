@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/miamiboy/',
   'location': '',
   'countries': 26,
-  'markers': 10019,
-  'photos': 15589
+  'markers': 10020,
+  'photos': 15596
 }
