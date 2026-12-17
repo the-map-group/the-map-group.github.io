@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/138182637@N08/',
   'location': 'Gent, België',
   'countries': 27,
-  'markers': 1063,
-  'photos': 1381
+  'markers': 1064,
+  'photos': 1382
 }
