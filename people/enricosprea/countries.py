@@ -1,9 +1,9 @@
 countries_dict = {
-  'IT': ['Italy', 658, 665],
+  'IT': ['Italy', 653, 660],
   'UA': ['Ukraine', 2, 2],
   'GB': ['United Kingdom', 19, 19],
   'RU': ['Russia', 21, 21],
-  'DE': ['Germany', 25, 25],
+  'DE': ['Germany', 24, 24],
   'AM': ['Armenia', 30, 32],
   'JO': ['Jordan', 11, 11],
   'AE': ['United Arab Emirates', 13, 13],
