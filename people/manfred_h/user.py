@@ -7,5 +7,5 @@ user_info = {
   'location': 'Hamm-Bockum, Germany',
   'countries': 8,
   'markers': 851,
-  'photos': 1650
+  'photos': 1651
 }
