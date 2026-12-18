@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/enricoveneruso/',
   'location': 'Napoli, Italia',
   'countries': 13,
-  'markers': 340,
-  'photos': 343
+  'markers': 341,
+  'photos': 344
 }
