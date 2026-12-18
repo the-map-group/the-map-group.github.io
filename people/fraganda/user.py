@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/fraganda/',
   'location': 'Ghent, Belgium',
   'countries': 17,
-  'markers': 364,
-  'photos': 365
+  'markers': 365,
+  'photos': 366
 }
