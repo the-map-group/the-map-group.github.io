@@ -1,7 +1,7 @@
 countries_dict = {
   'GB': ['United Kingdom', 328, 424],
   'CH': ['Switzerland', 40, 55],
-  'US': ['United States', 4248, 5083],
+  'US': ['United States', 4250, 5085],
   'IT': ['Italy', 361, 548],
   'MX': ['Mexico', 267, 363],
   'ES': ['Spain', 155, 240],
