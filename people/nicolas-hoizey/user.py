@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/nicolas-hoizey/',
   'location': 'Paris, France',
   'countries': 20,
-  'markers': 461,
-  'photos': 513
+  'markers': 462,
+  'photos': 514
 }
