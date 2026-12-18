@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/jenskoschitzki/',
   'location': 'Munich, Germany',
   'countries': 15,
-  'markers': 10453,
-  'photos': 39922
+  'markers': 10463,
+  'photos': 39934
 }
