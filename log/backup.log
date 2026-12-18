@@ -2,8 +2,8 @@ Started backup of the new data...
 Copying data...
 Commiting data to git...
 Initialized empty Git repository in /home/pi/github/the-map-group.backup/.git/
-[main (root-commit) 629f17f] Backup commit
- 5225 files changed, 1392545 insertions(+)
+[main (root-commit) 6b17f0e] Backup commit
+ 5225 files changed, 1399891 insertions(+)
  create mode 100644 CNAME
  create mode 100644 README.md
  create mode 100644 _gitignore
