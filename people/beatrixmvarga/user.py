@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/beatrixmvarga/',
   'location': 'USA',
   'countries': 4,
-  'markers': 821,
-  'photos': 829
+  'markers': 822,
+  'photos': 830
 }
