@@ -4,7 +4,7 @@ countries_dict = {
   'GB': ['United Kingdom', 178, 320],
   'ZA': ['South Africa', 125, 275],
   'PE': ['Peru', 66, 167],
-  'ES': ['Spain', 504, 754],
+  'ES': ['Spain', 502, 751],
   'BE': ['Belgium', 50, 76],
   'CA': ['Canada', 43, 116],
   'AR': ['Argentina', 89, 126],
