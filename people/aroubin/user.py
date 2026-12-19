@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/aroubin/',
   'location': '',
   'countries': 10,
-  'markers': 2813,
-  'photos': 8754
+  'markers': 2814,
+  'photos': 8755
 }
