@@ -7,5 +7,5 @@ user_info = {
   'location': 'Preston, England',
   'countries': 4,
   'markers': 13070,
-  'photos': 21438
+  'photos': 21460
 }
