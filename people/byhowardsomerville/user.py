@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/byhowardsomerville/',
   'location': 'London, UK',
   'countries': 38,
-  'markers': 1383,
-  'photos': 1579
+  'markers': 1384,
+  'photos': 1580
 }
