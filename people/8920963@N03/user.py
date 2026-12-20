@@ -7,5 +7,5 @@ user_info = {
   'location': 'Herning, Denmark',
   'countries': 30,
   'markers': 12636,
-  'photos': 18202
+  'photos': 18203
 }
