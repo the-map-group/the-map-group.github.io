@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/archstanton/',
   'location': '',
   'countries': 37,
-  'markers': 47744,
-  'photos': 57116
+  'markers': 47769,
+  'photos': 57155
 }
