@@ -1,5 +1,5 @@
 countries_dict = {
-  'UY': ['Uruguay', 634, 2195],
+  'UY': ['Uruguay', 634, 2196],
   'PE': ['Peru', 41, 89],
   'MX': ['Mexico', 26, 295],
   'CL': ['Chile', 7, 15],
