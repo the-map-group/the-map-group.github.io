@@ -7,5 +7,5 @@ user_info = {
   'location': 'Linsengericht, Germany',
   'countries': 11,
   'markers': 1631,
-  'photos': 6879
+  'photos': 6880
 }
