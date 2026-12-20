@@ -7,5 +7,5 @@ user_info = {
   'location': 'Sa Rapita, Spain',
   'countries': 13,
   'markers': 3931,
-  'photos': 6261
+  'photos': 6262
 }
