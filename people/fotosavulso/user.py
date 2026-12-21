@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/fotosavulso/',
   'location': '',
   'countries': 12,
-  'markers': 590,
-  'photos': 638
+  'markers': 593,
+  'photos': 641
 }
