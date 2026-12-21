@@ -11,7 +11,7 @@ countries_dict = {
   'FR': ['France', 2, 3],
   'DE': ['Germany', 3, 5],
   'TR': ['Turkey', 2, 2],
-  'US': ['United States', 2, 2],
+  'US': ['United States', 3, 3],
   'AU': ['Australia', 2, 9],
   'EG': ['Egypt', 2, 2],
   'CA': ['Canada', 1, 1],
