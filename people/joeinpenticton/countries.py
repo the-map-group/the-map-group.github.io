@@ -1,5 +1,5 @@
 countries_dict = {
-  'US': ['United States', 555, 563],
+  'US': ['United States', 556, 564],
   'DE': ['Germany', 2, 2],
   'CA': ['Canada', 292, 295],
   'PT': ['Portugal', 42, 43],
