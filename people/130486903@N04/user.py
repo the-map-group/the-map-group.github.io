@@ -7,5 +7,5 @@ user_info = {
   'location': 'Maribor, Slovenia',
   'countries': 4,
   'markers': 407,
-  'photos': 436
+  'photos': 437
 }
