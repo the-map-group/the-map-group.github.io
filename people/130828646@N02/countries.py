@@ -3,7 +3,7 @@ countries_dict = {
   'RE': ['Reunion', 4522, 23986],
   'MG': ['Madagascar', 670, 1265],
   'IT': ['Italy', 1005, 1741],
-  'FR': ['France', 5206, 8859],
+  'FR': ['France', 5206, 8860],
   'AE': ['United Arab Emirates', 91, 227],
   'OM': ['Oman', 339, 722],
   'IN': ['India', 37, 87],
