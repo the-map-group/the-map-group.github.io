@@ -2,7 +2,7 @@ countries_dict = {
   'DE': ['Germany', 6047, 6472],
   'GB': ['United Kingdom', 138, 141],
   'ES': ['Spain', 473, 516],
-  'IT': ['Italy', 407, 435],
+  'IT': ['Italy', 408, 436],
   'VA': ['Vatican City', 50, 56],
   'FI': ['Finland', 74, 76],
   'PT': ['Portugal', 184, 187],
