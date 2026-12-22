@@ -5196,5 +5196,7 @@ coords_dict = {
   '50.083506,14.395308': ['CZ', 'Czech Republic'],
   '36.0888,-5.775064': ['ES', 'Spain'],
   '50.087905,14.393259': ['CZ', 'Czech Republic'],
-  '50.084779,14.389064': ['CZ', 'Czech Republic']
+  '50.084779,14.389064': ['CZ', 'Czech Republic'],
+  '50.084284,14.391124': ['CZ', 'Czech Republic'],
+  '50.088256,14.393999': ['CZ', 'Czech Republic']
 }
