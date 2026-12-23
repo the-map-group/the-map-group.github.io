@@ -1,7 +1,7 @@
 countries_dict = {
   'US': ['United States', 556, 564],
   'DE': ['Germany', 2, 2],
-  'CA': ['Canada', 292, 295],
+  'CA': ['Canada', 293, 296],
   'PT': ['Portugal', 42, 43],
   'CU': ['Cuba', 1, 1],
   'ES': ['Spain', 7, 7],
