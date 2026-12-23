@@ -155,5 +155,6 @@ coords_dict = {
   '51.47881,5.646414': ['NL', 'Netherlands'],
   '52.375088,4.909118': ['NL', 'Netherlands'],
   '51.906333,4.491165': ['NL', 'Netherlands'],
-  '51.905585,4.498182': ['NL', 'Netherlands']
+  '51.905585,4.498182': ['NL', 'Netherlands'],
+  '52.044994,4.280247': ['NL', 'Netherlands']
 }
