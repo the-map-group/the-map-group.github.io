@@ -9,7 +9,7 @@ countries_dict = {
   'ZA': ['South Africa', 226, 319],
   'IN': ['India', 134, 240],
   'PW': ['Palau', 129, 138],
-  'GL': ['Greenland', 129, 164],
+  'GL': ['Greenland', 130, 171],
   'FM': ['Micronesia', 162, 170],
   'KG': ['Kyrgyzstan', 73, 79],
   'AR': ['Argentina', 78, 96],
