@@ -5,7 +5,7 @@ user_info = {
   'avatar': 'https://farm5.staticflickr.com/4894/buddyicons/167430854@N07_r.jpg',
   'url': 'https://www.flickr.com/photos/al_case/',
   'location': 'Ashland, Oregon, USA',
-  'countries': 19,
-  'markers': 776,
-  'photos': 896
+  'countries': 20,
+  'markers': 777,
+  'photos': 897
 }
