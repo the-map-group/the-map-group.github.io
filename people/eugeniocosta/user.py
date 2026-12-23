@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/eugeniocosta/',
   'location': 'Livorno, Italy',
   'countries': 2,
-  'markers': 653,
-  'photos': 672
+  'markers': 651,
+  'photos': 670
 }
