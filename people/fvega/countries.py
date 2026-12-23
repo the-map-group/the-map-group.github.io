@@ -11,5 +11,5 @@ countries_dict = {
   'SE': ['Sweden', 136, 172],
   'LV': ['Latvia', 59, 80],
   'EE': ['Estonia', 52, 65],
-  'LT': ['Lithuania', 5, 6]
+  'LT': ['Lithuania', 8, 9]
 }
