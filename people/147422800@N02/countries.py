@@ -1,7 +1,7 @@
 countries_dict = {
   'FR': ['France', 2, 4],
-  'IT': ['Italy', 16, 21],
-  'PT': ['Portugal', 5, 6],
+  'IT': ['Italy', 17, 22],
+  'PT': ['Portugal', 7, 8],
   'DE': ['Germany', 52, 80],
   'PE': ['Peru', 10, 16],
   'NA': ['Namibia', 6, 8],
