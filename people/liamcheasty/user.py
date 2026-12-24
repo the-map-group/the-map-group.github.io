@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/liamcheasty/',
   'location': 'Waterford, Ireland',
   'countries': 29,
-  'markers': 3832,
-  'photos': 19001
+  'markers': 3835,
+  'photos': 19004
 }
