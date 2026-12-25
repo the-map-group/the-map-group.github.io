@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/spelio/',
   'location': '',
   'countries': 7,
-  'markers': 11820,
-  'photos': 14457
+  'markers': 11856,
+  'photos': 14493
 }
