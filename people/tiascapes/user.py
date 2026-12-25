@@ -7,5 +7,5 @@ user_info = {
   'location': 'Seattle, Washington, USA',
   'countries': 12,
   'markers': 876,
-  'photos': 1255
+  'photos': 1256
 }
