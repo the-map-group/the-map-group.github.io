@@ -10,6 +10,6 @@ countries_dict = {
   'TR': ['Turkey', 2, 2],
   'KE': ['Kenya', 342, 635],
   'QA': ['Qatar', 6, 7],
-  'BW': ['Botswana', 37, 48],
+  'BW': ['Botswana', 39, 51],
   'NA': ['Namibia', 4, 7]
 }
