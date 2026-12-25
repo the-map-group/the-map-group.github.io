@@ -1,9 +1,9 @@
 countries_dict = {
   'MU': ['Mauritius', 274, 389],
-  'RE': ['Reunion', 4522, 23986],
+  'RE': ['Reunion', 4522, 23987],
   'MG': ['Madagascar', 670, 1265],
   'IT': ['Italy', 1005, 1741],
-  'FR': ['France', 5213, 8874],
+  'FR': ['France', 5220, 8881],
   'AE': ['United Arab Emirates', 91, 227],
   'OM': ['Oman', 339, 722],
   'IN': ['India', 37, 87],
