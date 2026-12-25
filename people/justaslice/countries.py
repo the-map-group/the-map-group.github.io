@@ -4,7 +4,7 @@ countries_dict = {
   'NL': ['Netherlands', 14, 18],
   'US': ['United States', 875, 1283],
   'CN': ['China', 382, 510],
-  'MY': ['Malaysia', 418, 558],
+  'MY': ['Malaysia', 419, 559],
   'JP': ['Japan', 47, 61],
   'VA': ['Vatican City', 141, 454],
   'IT': ['Italy', 903, 1423],
