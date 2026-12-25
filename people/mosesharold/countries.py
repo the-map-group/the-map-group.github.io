@@ -38,7 +38,7 @@ countries_dict = {
   'GD': ['Grenada', 2, 10],
   'VC': ['St Vincent and the Grenadines', 5, 6],
   'AG': ['Antigua and Barbuda', 24, 38],
-  'ES': ['Spain', 102, 136],
+  'ES': ['Spain', 104, 139],
   'VI': ['U.S. Virgin Islands', 1, 3],
   'IT': ['Italy', 6, 6],
   'SC': ['Seychelles', 24, 31],
