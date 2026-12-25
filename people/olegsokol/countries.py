@@ -5,7 +5,7 @@ countries_dict = {
   'SE': ['Sweden', 11, 12],
   'FR': ['France', 38, 39],
   'PR': ['Puerto Rico', 10, 10],
-  'DE': ['Germany', 26, 26],
+  'DE': ['Germany', 27, 27],
   'CN': ['China', 46, 57],
   'MT': ['Malta', 11, 13],
   'CZ': ['Czech Republic', 17, 19],
