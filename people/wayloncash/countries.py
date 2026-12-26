@@ -8,7 +8,7 @@ countries_dict = {
   'AT': ['Austria', 265, 1210],
   'IT': ['Italy', 692, 2377],
   'HU': ['Hungary', 10, 238],
-  'PT': ['Portugal', 188, 339],
+  'PT': ['Portugal', 191, 343],
   'SM': ['San Marino', 6, 29],
   'GI': ['Gibraltar', 4, 104],
   'AD': ['Andorra', 13, 24],
