@@ -1,6 +1,6 @@
 countries_dict = {
-  'IT': ['Italy', 510, 961],
-  'US': ['United States', 665, 1186],
+  'IT': ['Italy', 512, 963],
+  'US': ['United States', 668, 1198],
   'DO': ['Dominican Republic', 80, 152],
   'DJ': ['Djibouti', 42, 69],
   'MM': ['Myanmar', 468, 568],
@@ -15,7 +15,7 @@ countries_dict = {
   'AR': ['Argentina', 78, 96],
   'CL': ['Chile', 268, 352],
   'CN': ['China', 370, 716],
-  'FK': ['Falkland Islands', 212, 448],
+  'FK': ['Falkland Islands', 213, 449],
   'GS': ['South Georgia and South Sandwich Islands', 162, 231],
   'MX': ['Mexico', 149, 201],
   'PT': ['Portugal', 194, 209],
