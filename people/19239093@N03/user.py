@@ -7,5 +7,5 @@ user_info = {
   'location': 'Strasbourg, France',
   'countries': 3,
   'markers': 9773,
-  'photos': 13160
+  'photos': 13165
 }
