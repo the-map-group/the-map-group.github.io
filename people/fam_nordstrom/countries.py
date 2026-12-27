@@ -1,9 +1,9 @@
 countries_dict = {
-  'ES': ['Spain', 778, 3033],
+  'ES': ['Spain', 778, 3036],
   'CN': ['China', 580, 2443],
   'IT': ['Italy', 204, 438],
   'VA': ['Vatican City', 33, 187],
-  'SE': ['Sweden', 649, 1332],
+  'SE': ['Sweden', 651, 1334],
   'US': ['United States', 669, 1081],
   'FI': ['Finland', 43, 65],
   'FR': ['France', 2, 257],
