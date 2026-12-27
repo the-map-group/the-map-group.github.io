@@ -2968,3 +2968,23 @@ Extracting photo coordinates and ids...
 Adding marker(s) to map...
 No new markers were added to the map
 Finished!
+Commiting map data...
+Done!
+Member has no geottaged photos. Sending e-mail...
+Getting member information...
+Done!
+
+##### Updating Group's Map...
+Generating map for 'The Map Group'
+78746 photos in the pool
+Extracting photo coordinates and ids...
+Extracting for the last 5000 photos
+Batch 1/10 | 500 photo(s) in 302 marker(s)Batch 2/10 | 1000 photo(s) in 632 marker(s)Batch 3/10 | 1500 photo(s) in 877 marker(s)Batch 4/10 | 2000 photo(s) in 1114 marker(s)Batch 5/10 | 2500 photo(s) in 1504 marker(s)Batch 6/10 | 3000 photo(s) in 1892 marker(s)Batch 7/10 | 3149 photo(s) in 2000 marker(s)
+Maximum number of markers on map reached!
+Adding marker(s) to map...
+Map already has 15014 marker(s)
+Added 8 new photo(s) to existing markers
+16 new marker(s) will be added to the map
+Max number of markers reached. Removing 16 marker(s)...
+Added marker 1/16Added marker 2/16Added marker 3/16Added marker 4/16Added marker 5/16Added marker 6/16Added marker 7/16Added marker 8/16Added marker 9/16Added marker 10/16Added marker 11/16Added marker 12/16Added marker 13/16Added marker 14/16Added marker 15/16Added marker 16/16
+Finished!
