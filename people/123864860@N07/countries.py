@@ -28,7 +28,7 @@ countries_dict = {
   'CU': ['Cuba', 17, 25],
   'IS': ['Iceland', 323, 553],
   'SJ': ['Svalbard and Jan Mayen', 194, 289],
-  'NZ': ['New Zealand', 268, 425],
+  'NZ': ['New Zealand', 276, 437],
   'LS': ['Lesotho', 15, 19],
   'PY': ['Paraguay', 3, 9],
   'CH': ['Switzerland', 4, 4],
@@ -55,6 +55,6 @@ countries_dict = {
   'AT': ['Austria', 3, 16],
   'GI': ['Gibraltar', 7, 10],
   'GB': ['United Kingdom', 48, 112],
-  'PL': ['Poland', 4, 20],
+  'PL': ['Poland', 9, 37],
   'MG': ['Madagascar', 45, 79]
 }
