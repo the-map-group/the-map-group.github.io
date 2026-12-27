@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/diwan/',
   'location': 'Magdeburg, Germany',
   'countries': 27,
-  'markers': 9035,
-  'photos': 9611
+  'markers': 9036,
+  'photos': 9612
 }
