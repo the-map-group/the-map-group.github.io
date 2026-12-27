@@ -119,7 +119,7 @@ countries_dict = {
   'SI': ['Slovenia', 2, 3],
   'HR': ['Croatia', 59, 66],
   'ME': ['Montenegro', 27, 30],
-  'MT': ['Malta', 35, 51],
+  'MT': ['Malta', 37, 55],
   'VA': ['Vatican City', 12, 15],
   'MC': ['Monaco', 10, 15],
   'VN': ['Vietnam', 83, 97],
