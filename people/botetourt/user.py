@@ -7,5 +7,5 @@ user_info = {
   'location': 'Near Fincastle, Botetourt County, Va., USA',
   'countries': 13,
   'markers': 5009,
-  'photos': 9251
+  'photos': 9252
 }
