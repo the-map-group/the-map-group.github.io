@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/134205948@N02/',
   'location': 'Roma, Italy',
   'countries': 10,
-  'markers': 7569,
-  'photos': 8487
+  'markers': 7571,
+  'photos': 8489
 }
