@@ -811,5 +811,7 @@ coords_dict = {
   '47.291215,7.671697': ['CH', 'Switzerland'],
   '47.372118,7.811826': ['CH', 'Switzerland'],
   '47.360731,7.670474': ['CH', 'Switzerland'],
-  '47.361923,7.719655': ['CH', 'Switzerland']
+  '47.361923,7.719655': ['CH', 'Switzerland'],
+  '47.369204,7.696437': ['CH', 'Switzerland'],
+  '47.206362,7.546641': ['CH', 'Switzerland']
 }
