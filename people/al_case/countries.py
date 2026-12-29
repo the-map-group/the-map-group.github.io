@@ -18,5 +18,5 @@ countries_dict = {
   'PL': ['Poland', 3, 3],
   'FO': ['Faroe Islands', 5, 5],
   'CA': ['Canada', 3, 3],
-  'ES': ['Spain', 1, 1]
+  'ES': ['Spain', 2, 2]
 }
