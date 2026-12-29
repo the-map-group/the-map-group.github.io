@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/starcitizen/',
   'location': '',
   'countries': 10,
-  'markers': 3821,
-  'photos': 3946
+  'markers': 3822,
+  'photos': 3947
 }
