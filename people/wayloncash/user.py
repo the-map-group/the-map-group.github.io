@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/wayloncash/',
   'location': '',
   'countries': 29,
-  'markers': 25229,
-  'photos': 50258
+  'markers': 25230,
+  'photos': 50259
 }
