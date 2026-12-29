@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/michealfrankstraus/',
   'location': 'Portland-on-Willamette, USA',
   'countries': 39,
-  'markers': 1774,
-  'photos': 1888
+  'markers': 1775,
+  'photos': 1889
 }
