@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/76410117@N04/',
   'location': '',
   'countries': 8,
-  'markers': 2294,
-  'photos': 4646
+  'markers': 2296,
+  'photos': 4649
 }
