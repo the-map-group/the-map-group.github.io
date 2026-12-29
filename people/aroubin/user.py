@@ -7,5 +7,5 @@ user_info = {
   'location': '',
   'countries': 10,
   'markers': 2815,
-  'photos': 8756
+  'photos': 8768
 }
