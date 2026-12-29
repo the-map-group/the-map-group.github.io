@@ -9,5 +9,5 @@ countries_dict = {
   'ES': ['Spain', 42, 102],
   'JP': ['Japan', 48, 113],
   'KR': ['South Korea', 59, 98],
-  'GR': ['Greece', 74, 128]
+  'GR': ['Greece', 75, 129]
 }
