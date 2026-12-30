@@ -7,5 +7,5 @@ user_info = {
   'location': 'Waterford, Ireland',
   'countries': 29,
   'markers': 3835,
-  'photos': 19004
+  'photos': 19005
 }
