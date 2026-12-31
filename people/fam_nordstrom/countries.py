@@ -1,14 +1,14 @@
 countries_dict = {
-  'ES': ['Spain', 778, 3036],
+  'ES': ['Spain', 778, 3038],
   'CN': ['China', 580, 2443],
   'IT': ['Italy', 204, 438],
   'VA': ['Vatican City', 33, 187],
-  'SE': ['Sweden', 651, 1334],
+  'SE': ['Sweden', 653, 1337],
   'US': ['United States', 669, 1081],
   'FI': ['Finland', 43, 65],
   'FR': ['France', 2, 257],
   'MA': ['Morocco', 57, 463],
-  'CZ': ['Czech Republic', 239, 697],
+  'CZ': ['Czech Republic', 240, 699],
   'OM': ['Oman', 2, 2],
   'GB': ['United Kingdom', 17, 24],
   'IN': ['India', 1006, 3617],
@@ -21,7 +21,7 @@ countries_dict = {
   'CL': ['Chile', 5, 55],
   'UY': ['Uruguay', 173, 224],
   'DK': ['Denmark', 9, 12],
-  'NO': ['Norway', 360, 506],
+  'NO': ['Norway', 362, 509],
   'BR': ['Brazil', 35, 40],
   'PE': ['Peru', 719, 2216]
 }
