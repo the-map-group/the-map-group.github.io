@@ -1,7 +1,7 @@
 countries_dict = {
   'MA': ['Morocco', 96, 131],
   'TN': ['Tunisia', 232, 431],
-  'PT': ['Portugal', 2826, 4322],
+  'PT': ['Portugal', 2827, 4323],
   'IT': ['Italy', 13, 16],
   'FR': ['France', 176, 363],
   'ES': ['Spain', 656, 958],
