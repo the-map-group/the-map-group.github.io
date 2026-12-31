@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/renato59/',
   'location': 'Barcelona, Spain',
   'countries': 4,
-  'markers': 491,
-  'photos': 1654
+  'markers': 492,
+  'photos': 1655
 }
