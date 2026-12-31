@@ -5256,5 +5256,14 @@ coords_dict = {
   '54.460496,-8.455103': ['IE', 'Ireland'],
   '45.764983,9.426429': ['IT', 'Italy'],
   '45.70795,9.456304': ['IT', 'Italy'],
-  '-51.307789,-59.59827': ['FK', 'Falkland Islands']
+  '-51.307789,-59.59827': ['FK', 'Falkland Islands'],
+  '-53.974886,-37.739535': ['GS', 'South Georgia and South Sandwich Islands'],
+  '-53.952265,-37.767001': ['GS', 'South Georgia and South Sandwich Islands'],
+  '-53.965193,-37.79996': ['GS', 'South Georgia and South Sandwich Islands'],
+  '-53.942566,-37.865878': ['GS', 'South Georgia and South Sandwich Islands'],
+  '-53.958729,-37.827425': ['GS', 'South Georgia and South Sandwich Islands'],
+  '-53.910221,-37.832919': ['GS', 'South Georgia and South Sandwich Islands'],
+  '51.949468,-5.183533': ['GB', 'United Kingdom'],
+  '51.950103,-5.182847': ['GB', 'United Kingdom'],
+  '51.949045,-5.185078': ['GB', 'United Kingdom']
 }

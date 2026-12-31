@@ -16,10 +16,10 @@ countries_dict = {
   'CL': ['Chile', 268, 352],
   'CN': ['China', 370, 716],
   'FK': ['Falkland Islands', 213, 449],
-  'GS': ['South Georgia and South Sandwich Islands', 162, 231],
+  'GS': ['South Georgia and South Sandwich Islands', 168, 237],
   'MX': ['Mexico', 149, 201],
   'PT': ['Portugal', 194, 209],
-  'AQ': ['Antarctica', 89, 189],
+  'AQ': ['Antarctica', 91, 196],
   'ET': ['Ethiopia', 161, 334],
   'BR': ['Brazil', 246, 460],
   'WS': ['Samoa', 138, 156],
@@ -54,7 +54,7 @@ countries_dict = {
   'SE': ['Sweden', 14, 19],
   'AT': ['Austria', 3, 16],
   'GI': ['Gibraltar', 7, 10],
-  'GB': ['United Kingdom', 48, 112],
+  'GB': ['United Kingdom', 52, 119],
   'PL': ['Poland', 9, 37],
   'MG': ['Madagascar', 60, 96]
 }
