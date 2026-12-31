@@ -13,7 +13,7 @@ countries_dict = {
   'CO': ['Colombia', 89, 133],
   'AT': ['Austria', 16, 28],
   'PA': ['Panama', 79, 130],
-  'CR': ['Costa Rica', 65, 88],
+  'CR': ['Costa Rica', 68, 95],
   'CL': ['Chile', 17, 39],
   'SG': ['Singapore', 86, 107],
   'RU': ['Russia', 123, 204],
