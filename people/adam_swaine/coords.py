@@ -15396,5 +15396,13 @@ coords_dict = {
   '50.8856,-0.197153': ['GB', 'United Kingdom'],
   '50.907633,-0.197582': ['GB', 'United Kingdom'],
   '50.89383,-0.201101': ['GB', 'United Kingdom'],
-  '50.89475,-0.200414': ['GB', 'United Kingdom']
+  '50.89475,-0.200414': ['GB', 'United Kingdom'],
+  '50.878344,-0.189428': ['GB', 'United Kingdom'],
+  '50.891989,-0.210714': ['GB', 'United Kingdom'],
+  '50.893613,-0.203418': ['GB', 'United Kingdom'],
+  '50.907254,-0.200242': ['GB', 'United Kingdom'],
+  '50.908228,-0.201187': ['GB', 'United Kingdom'],
+  '50.906334,-0.197582': ['GB', 'United Kingdom'],
+  '50.907038,-0.201873': ['GB', 'United Kingdom'],
+  '50.906821,-0.204019': ['GB', 'United Kingdom']
 }
