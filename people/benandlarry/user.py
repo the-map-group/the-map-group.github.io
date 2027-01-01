@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/benandlarry/',
   'location': 'Canada',
   'countries': 33,
-  'markers': 11266,
-  'photos': 51946
+  'markers': 11274,
+  'photos': 51954
 }
