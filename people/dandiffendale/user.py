@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/dandiffendale/',
   'location': 'Pisa, Italy',
   'countries': 18,
-  'markers': 2381,
-  'photos': 17079
+  'markers': 2383,
+  'photos': 17090
 }
