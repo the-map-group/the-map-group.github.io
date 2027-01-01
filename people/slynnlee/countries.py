@@ -7,7 +7,7 @@ countries_dict = {
   'VA': ['Vatican City', 1, 1],
   'RU': ['Russia', 2, 2],
   'CU': ['Cuba', 2, 2],
-  'NL': ['Netherlands', 36, 46],
+  'NL': ['Netherlands', 40, 50],
   'AU': ['Australia', 11, 13],
   'AT': ['Austria', 3, 11],
   'PT': ['Portugal', 1, 2],
