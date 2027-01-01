@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/jasonfrels/',
   'location': 'USA',
   'countries': 7,
-  'markers': 175,
-  'photos': 205
+  'markers': 176,
+  'photos': 206
 }
