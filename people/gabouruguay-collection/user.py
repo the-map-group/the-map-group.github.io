@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/gabouruguay-collection/',
   'location': 'Uruguay',
   'countries': 11,
-  'markers': 1056,
-  'photos': 3366
+  'markers': 1057,
+  'photos': 3367
 }

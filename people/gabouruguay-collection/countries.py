@@ -8,6 +8,6 @@ countries_dict = {
   'ZA': ['South Africa', 61, 154],
   'ES': ['Spain', 42, 102],
   'JP': ['Japan', 48, 113],
-  'KR': ['South Korea', 59, 99],
+  'KR': ['South Korea', 60, 100],
   'GR': ['Greece', 75, 129]
 }
