@@ -7,5 +7,5 @@ user_info = {
   'location': 'Kilwinning',
   'countries': 13,
   'markers': 518,
-  'photos': 14561
+  'photos': 14562
 }
