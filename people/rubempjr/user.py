@@ -6,6 +6,6 @@ user_info = {
   'url': 'https://www.flickr.com/photos/rubempjr/',
   'location': 'Rio de Janeiro, Brasil',
   'countries': 17,
-  'markers': 8763,
-  'photos': 22710
+  'markers': 8764,
+  'photos': 22711
 }
