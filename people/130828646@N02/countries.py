@@ -1,6 +1,6 @@
 countries_dict = {
   'MU': ['Mauritius', 274, 389],
-  'RE': ['Reunion', 4522, 23993],
+  'RE': ['Reunion', 4523, 24003],
   'MG': ['Madagascar', 670, 1265],
   'IT': ['Italy', 1005, 1741],
   'FR': ['France', 5240, 8904],
