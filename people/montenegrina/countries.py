@@ -3,7 +3,7 @@ countries_dict = {
   'MA': ['Morocco', 13, 15],
   'FR': ['France', 76, 88],
   'PT': ['Portugal', 14, 22],
-  'ME': ['Montenegro', 859, 960],
+  'ME': ['Montenegro', 861, 963],
   'ES': ['Spain', 118, 137],
   'HR': ['Croatia', 58, 65],
   'CZ': ['Czech Republic', 52, 61],
