@@ -2966,3 +2966,38 @@ Map already has 7777 marker(s)
 Added marker 1/2
 Added marker 2/2
 Finished!
+Commiting map data...
+Done!
+Getting member information...
+Done!
+
+##### Updating map for member: The Jacob Blanck Pho...
+Getting locations and countries...
+Starting 'Flickr Map' script...
+Generating map for 'The Jacob Blanck Photography'
+154 photos in the photostream
+7 new photo(s) added
+Extracting photo coordinates and ids...
+Batch 1/1 | 0 photo(s) in 0 marker(s)
+Adding marker(s) to map...
+Map already has 58 marker(s)
+No new markers were added to the map
+Finished!
+Everything is up-to-date. Nothing to commit!
+Getting member information...
+Done!
+
+##### Updating Group's Map...
+Generating map for 'The Map Group'
+79117 photos in the pool
+Extracting photo coordinates and ids...
+Extracting for the last 5000 photos
+Batch 1/10 | 500 photo(s) in 297 marker(s)Batch 2/10 | 1000 photo(s) in 547 marker(s)Batch 3/10 | 1500 photo(s) in 887 marker(s)Batch 4/10 | 2000 photo(s) in 1153 marker(s)Batch 5/10 | 2500 photo(s) in 1392 marker(s)Batch 6/10 | 3000 photo(s) in 1784 marker(s)Batch 7/10 | 3269 photo(s) in 2000 marker(s)
+Maximum number of markers on map reached!
+Adding marker(s) to map...
+Map already has 15130 marker(s)
+Added 34 new photo(s) to existing markers
+60 new marker(s) will be added to the map
+Max number of markers reached. Removing 60 marker(s)...
+Added marker 1/60Added marker 2/60Added marker 3/60Added marker 4/60Added marker 5/60Added marker 6/60Added marker 7/60Added marker 8/60Added marker 9/60Added marker 10/60Added marker 11/60Added marker 12/60Added marker 13/60Added marker 14/60Added marker 15/60Added marker 16/60Added marker 17/60Added marker 18/60Added marker 19/60Added marker 20/60Added marker 21/60Added marker 22/60Added marker 23/60Added marker 24/60Added marker 25/60Added marker 26/60Added marker 27/60Added marker 28/60Added marker 29/60Added marker 30/60Added marker 31/60Added marker 32/60Added marker 33/60Added marker 34/60Added marker 35/60Added marker 36/60Added marker 37/60Added marker 38/60Added marker 39/60Added marker 40/60Added marker 41/60Added marker 42/60Added marker 43/60Added marker 44/60Added marker 45/60Added marker 46/60Added marker 47/60Added marker 48/60Added marker 49/60Added marker 50/60Added marker 51/60Added marker 52/60Added marker 53/60Added marker 54/60Added marker 55/60Added marker 56/60Added marker 57/60Added marker 58/60Added marker 59/60Added marker 60/60
+Finished!
